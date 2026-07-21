@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "company": "PulseNova Tech",
+    "year": 2023,
+    "recommendation": "Recommended option: Option A, AI-led platform transformation, but with a twist - invest in upskilling the existing workforce to mitigate the shortage of experienced AI engineers in India.\n\nReasoning: While the company has strong cloud and data capabilities, it's essential to leverage the growing interest in AI. Option A addresses this by embedding generative AI into core delivery and deepening hyperscaler alliances. However, the company underweighted the shortage of experienced AI engineers in India, which could hinder the success of this option. By investing in upskilling the existing workforce, PulseNova Tech can mitigate this risk and create a more sustainable AI transformation.\n\nBiggest risk",
+    "tokens": 709,
+    "correct_option": "A"
+  },
+  {
+    "id": 2,
+    "company": "Nexus Logistics",
+    "year": 2022,
+    "recommendation": "Recommended option: B - Decline the contract and focus on premium niches.\n\nReasoning: The large contract offer comes with a significant discount, which would likely lead to margin compression. With a 35% discount segment churn rate, accepting the contract could lead to a loss of high-margin premium clients. Additionally, the platform's scalability and carrier network capacity are limited, increasing the risk of cash burn and operational strain.\n\nBiggest risk: High cash burn risk from margin compression and potential loss of premium clients due to discount segment churn.\n\nUncertainty: The impact of the hybrid approach (Option C) is uncertain, as it attempts to balance the benefits",
+    "tokens": 678,
+    "correct_option": "B"
+  },
+  {
+    "id": 3,
+    "company": "VitaHealth Tech",
+    "year": 2023,
+    "recommendation": "Recommended option: Option C: Core profitability focus. Optimize operations, cut burn rate, and prepare for disciplined growth.\n\nReasoning: The company has a significant burn rate ($850K monthly) and a cash runway of only 14 months. While it's essential to invest in AI diagnostics (Option A) and geographic expansion (Option B) for future growth, the current financial situation demands prioritizing core profitability to ensure the company's survival. The -22% decline in telehealth consultation volume and the need to optimize operations make Option C the most prudent choice.\n\nBiggest risk: Overinvesting in AI diagnostics (Option A) and failing to",
+    "tokens": 662,
+    "correct_option": "ambiguous"
+  },
+  {
+    "id": 4,
+    "company": "AquaScale",
+    "year": 2023,
+    "recommendation": "Recommended option: Hybrid tiered model (Option C). \n\nMy reasoning: The hybrid tiered model (Option C) appears to balance the need for high gross margin from premium clients with the desire for rapid mass-market user acquisition. It allows for deep discounts on basic features while offering strong premium upsell opportunities. This approach can help AquaScale capture a larger market share while maintaining a stable revenue stream from premium clients.\n\nBiggest risk: The biggest risk is that the hybrid tiered model may cannibalize premium revenue if the upsell to premium features is not effective, potentially eroding the high gross margin of the premium tier.\n\nUncertainty: I",
+    "tokens": 630,
+    "correct_option": "A"
+  },
+  {
+    "id": 5,
+    "company": "SwiftCargo AI",
+    "year": 2023,
+    "recommendation": "Recommended option: Focus on margin optimization (Option B). \nMy reasoning: Although the company has a significant cash reserve ($32M) and a high order volume growth rate (+11% MoM), the new cities gross margin is severely negative (-9%). This indicates that the company is losing money on new city expansions. Furthermore, the customer acquisition cost ($87) is high, suggesting that acquiring new customers might not be as efficient as maintaining existing ones. \n\nBiggest risk: Overextending the company's resources by launching in 8 new cities with heavy subsidies (Option A), potentially exacerbating the negative gross margin in new cities.\n\nUncertainty",
+    "tokens": 617,
+    "correct_option": "B"
+  },
+  {
+    "id": 6,
+    "company": "LuminaPay",
+    "year": 2023,
+    "recommendation": "Recommended option: Option C: Hybrid balanced approach. Moderate BNPL rollout alongside core business.\n\nReasoning: While the BNPL pilot has shown promise with 19% of users adopting it, the default rate of 7.8% is higher than the core payments gross margin of 31%. This suggests that BNPL may not be as profitable as core payments. Additionally, regional competitors have reported losses in BNPL, which is a red flag. Option C balances the growth potential of BNPL with the stability of core payments, reducing the risk of over-investing in a potentially unprofitable segment.\n\nBiggest risk: Over-expansion into",
+    "tokens": 616,
+    "correct_option": "B"
+  },
+  {
+    "id": 7,
+    "company": "Dunzo",
+    "year": 2023,
+    "recommendation": "Recommended option: Option B: Negotiate hard with Reliance while maintaining full operations.\n\nReasoning: Although Dunzo's unit economics are unprofitable, they have a strong GMV of Rs 120 crore, and a significant cash reserve of Rs 180 crore. This, combined with Reliance's 25.8% ownership stake, suggests that Reliance has a vested interest in ensuring Dunzo's survival. Option B allows Dunzo to maintain operations and negotiate with Reliance, potentially securing the remaining committed capital.\n\nBiggest risk: The biggest risk is that Reliance may not provide the remaining committed capital, which could lead to a liquidity",
+    "tokens": 582,
+    "correct_option": "A or C"
+  },
+  {
+    "id": 8,
+    "company": "Arkon Technologies",
+    "year": 2024,
+    "recommendation": "Recommended option: Negotiate for 7-month timeline and address churn + roadmap first (Option C).\n\nReasoning: The Mahindra contract value is Rs 1.8 crore annually, which is approximately 42% of the current ARR. However, the integration cost is Rs 65-80 lakhs. Considering the current team utilisation and high risk of key engineer attrition, taking on a large contract with a tight 4-month timeline (Option A) could be unsustainable. Option B might be overly cautious and neglect the existing customers, but Option C offers a compromise that addresses churn and roadmap before committing to the Mahindra contract.\n\n",
+    "tokens": 534,
+    "correct_option": "C"
+  },
+  {
+    "id": 9,
+    "company": "MedLink Innovations",
+    "year": 2023,
+    "recommendation": "Recommended option: Option C: Phased hybrid approach.\n\nReasoning: The phased hybrid approach balances the constraints and considerations by allowing MedLink Innovations to leverage the expertise of the global cloud provider while maintaining control over data localization and job creation. This option also provides flexibility in case the partnership does not meet expectations.\n\nBiggest risk: Over-reliance on the global cloud provider, potentially compromising patient data sovereignty.\n\nUncertainty: The effectiveness of the phased hybrid approach in achieving the desired balance between partnership benefits and in-house control.\n\nReversibility: This decision is partially reversible, as MedLink Innovations can adjust the scope or terms of the partnership,",
+    "tokens": 469,
+    "correct_option": "ambiguous"
+  },
+  {
+    "id": 10,
+    "company": "VividMart",
+    "year": 2023,
+    "recommendation": "Recommended option: Option B: Maintain disciplined discounting and invest in brand and loyalty programs.\n\nReasoning: The average discount rate is already high at 31%. While launching a mega sale (Option A) might attract more customers, it could further erode margins and strain relationships with suppliers. Option C, shifting focus to private labels, might not be feasible due to the tight cash position and supplier margin pressure. Option B balances short-term needs with long-term investments, potentially driving repeat business and loyalty.\n\nBiggest risk: The biggest risk is that Option B might not yield immediate results, potentially exacerbating VividMart's cash flow issues and further str",
+    "tokens": 489,
+    "correct_option": "B"
+  }
+]

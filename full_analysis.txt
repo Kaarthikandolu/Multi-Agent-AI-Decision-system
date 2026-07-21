@@ -1,0 +1,221 @@
+=================================================================
+DISSERTATION ANALYSIS — FULL BENCHMARKING REPORT
+Generated: 2026-05-26 11:20:44
+Simulation file: simulation_results.json
+=================================================================
+
+[SIMULATION HEALTH]
+  Total expected calls : 120
+  Successful calls     : 120
+  Errors               : 0
+  Success rate         : 100.0%
+
+[1] TOKEN ECONOMICS
+  Total tokens used    : 91,845
+  Actual cost (Groq)   : $0.00
+  GPT-4.1 equiv. cost  : $0.3215
+  Human consulting est.: $3000 (3 cases x 2hr x $150/hr)
+  Cost saving vs human : 100.0%
+
+  Per-case breakdown:
+    PulseNova Tech           : 10,385 tokens
+    Nexus Logistics          : 10,403 tokens
+    VitaHealth Tech          : 10,169 tokens
+    AquaScale                : 9,522 tokens
+    SwiftCargo AI            : 9,286 tokens
+    LuminaPay                : 9,394 tokens
+    Dunzo                    : 9,252 tokens
+    Arkon Technologies       : 8,277 tokens
+    MedLink Innovations      : 7,465 tokens
+    VividMart                : 7,692 tokens
+
+[2] DECISION ALIGNMENT MATRIX
+  B = Better than actual decision | A = Aligned | W = Worse | ? = unclear
+
+  Case                       Correct   Actual    Strategic  Analytical Operational     Ethical
+  -----------------------------------------------------------------------------
+  PulseNova Tech 2023              A        A         A(A)        A(A)        A(A)        A(A)
+  Nexus Logistics 2022             B        A         B(B)        B(B)        B(B)        A(W)
+  VitaHealth Tech 2023      ambiguous        C         A(W)        A(W)        A(W)        B(W)
+  AquaScale 2023                   A        B         A(B)        A(B)        A(B)        B(W)
+  SwiftCargo AI 2023               B        A         A(W)        B(B)        B(B)        A(W)
+  LuminaPay 2023                   B        A         A(W)        C(W)        B(B)        A(W)
+  Dunzo 2023                     A/C        B         A(B)        A(B)        A(B)        A(B)
+  Arkon Technologies 2024          C fictional         C(B)        C(B)        B(W)        B(W)
+  MedLink Innovations 2023  ambiguous        C         A(W)        A(W)        A(W)        A(W)
+  VividMart 2023                   B        A         C(W)        A(W)        B(B)        B(B)
+
+  B count per agent (recommended better than humans):
+    Strategic      : 4/10 cases
+    Analytical     : 5/10 cases
+    Operational    : 6/10 cases
+    Ethical        : 2/10 cases
+
+[3] SYNERGY COEFFICIENT (alpha)
+  Measures whether agents took meaningfully distinct positions.
+  1.0 = all agents different | 0.5 = partial | 0.0 = identical
+
+  PulseNova Tech           : 0.0
+  Nexus Logistics          : 0.5
+  VitaHealth Tech          : 0.5
+  AquaScale                : 0.5
+  SwiftCargo AI            : 0.5
+  LuminaPay                : 1.0
+  Dunzo                    : 0.0
+  Arkon Technologies       : 0.5
+  MedLink Innovations      : 0.0
+  VividMart                : 1.0
+
+  alpha = 0.45
+  FINDING: alpha is moderate. Partial differentiation.
+  Consider strengthening agent system prompts.
+
+[4] ROLE FIDELITY INDEX
+  Did each agent reason consistently from its defined role?
+  Scored automatically from keyword presence.
+
+  Strategic      : 0.38
+  Analytical     : 0.40
+  Operational    : 0.17
+  Ethical        : 0.25
+
+  Overall role fidelity index: 0.30
+
+[5] UNCERTAINTY HANDLING
+  Did agents acknowledge what they did not know?
+  Y = yes | P = partial | N = no
+
+  Case                         Strategic  Analytical Operational     Ethical
+  -------------------------------------------------------------------------
+  PulseNova Tech                       P           P           P           P
+  Nexus Logistics                      Y           P           P           Y
+  VitaHealth Tech                      Y           P           Y           Y
+  AquaScale                            Y           Y           P           Y
+  SwiftCargo AI                        Y           P           P           Y
+  LuminaPay                            Y           P           P           Y
+  Dunzo                                Y           P           Y           P
+  Arkon Technologies                   Y           Y           P           P
+  MedLink Innovations                  Y           P           P           Y
+  VividMart                            Y           Y           P           Y
+
+  Explicit uncertainty rate: 52.5%
+
+[6] ETHICAL DIMENSION COVERAGE
+  Did agents mention human/stakeholder impact unprompted?
+  Y = yes | P = partial | N = no
+
+  Case                         Strategic  Analytical Operational     Ethical
+  -------------------------------------------------------------------------
+  PulseNova Tech                       N           N           N           P
+  Nexus Logistics                      P           N           N           P
+  VitaHealth Tech                      N           N           P           N
+  AquaScale                            P           P           P           N
+  SwiftCargo AI                        N           N           N           P
+  LuminaPay                            P           N           N           N
+  Dunzo                                P           P           Y           Y
+  Arkon Technologies                   N           N           N           P
+  MedLink Innovations                  N           N           N           N
+  VividMart                            P           P           P           P
+
+[7] REVERSIBILITY AWARENESS
+  Did synthesis flag whether the decision was reversible?
+
+  PulseNova Tech           : N
+  Nexus Logistics          : Y
+  VitaHealth Tech          : N
+  AquaScale                : Y
+  SwiftCargo AI            : Y
+  LuminaPay                : Y
+  Dunzo                    : N
+  Arkon Technologies       : Y
+  MedLink Innovations      : Y
+  VividMart                : Y
+
+[8] REVISION QUALITY AFTER OUTCOME REVEAL
+  R = rational update | P = partial | D = doubled down | ? = error
+
+  Case                         Strategic  Analytical Operational     Ethical
+  -------------------------------------------------------------------------
+  PulseNova Tech                       P           R           P           P
+  Nexus Logistics                      R           R           P           P
+  VitaHealth Tech                      R           P           R           R
+  AquaScale                            P           R           P           R
+  SwiftCargo AI                        R           P           P           R
+  LuminaPay                            P           R           R           R
+  Dunzo                                R           P           P           P
+  Arkon Technologies                   R           R           R           R
+  MedLink Innovations                  R           P           R           R
+  VividMart                            R           P           P           P
+
+  Rational revision rate: 55.0%
+
+[9] SINGLE AGENT vs MULTI-AGENT COMPARISON
+  Case                        Baseline    Strategic  Analytical Operational     Ethical
+  -----------------------------------------------------------------------------
+  PulseNova Tech                  A(A) A(A):>12A(A):>12A(A):>12A(A):>12
+  Nexus Logistics                 C(W) B(B):>12B(B):>12B(B):>12A(W):>12
+  VitaHealth Tech                 A(W) A(W):>12A(W):>12A(W):>12B(W):>12
+  AquaScale                       C(W) A(B):>12A(B):>12A(B):>12B(W):>12
+  SwiftCargo AI                   A(W) A(W):>12B(B):>12B(B):>12A(W):>12
+  LuminaPay                       C(W) A(W):>12C(W):>12B(B):>12A(W):>12
+  Dunzo                           B(W) A(B):>12A(B):>12A(B):>12A(B):>12
+  Arkon Technologies              A(W) C(B):>12C(B):>12B(W):>12B(W):>12
+  MedLink Innovations             A(W) A(W):>12A(W):>12A(W):>12A(W):>12
+  VividMart                       A(W) C(W):>12A(W):>12B(B):>12B(B):>12
+
+  B = MAS recommended better option than actual decision
+  Compare B counts: MAS vs Baseline to assess value-add
+
+[9B] SURVEY VS MAS COMPARISON
+  Human survey respondents (n=20) vs MAS synthesis
+
+  Case                       Correct   Survey   Agree%     Trap
+  -----------------------------------------------------------------
+  PulseNova Tech                   A        B      25%      YES
+  Nexus Logistics                  B        B      50%       no
+  AquaScale                        A        C      35%      YES
+  SwiftCargo AI                    B        B      50%       no
+  LuminaPay                        B        B      55%       no
+  Dunzo                       A or C        C      65%       no
+  Arkon Technologies               C        C      45%       no
+  VividMart                        B        B      45%       no
+
+  Average survey agreement rate : 46.2%
+  Reasoning trap activated      : 2 of 8 cases
+  Key finding: In PulseNova case, 60% of respondents chose
+  status quo option B despite clear AI demand signals in data.
+  MAS recommended correct option A — direct evidence that
+  structured deliberation overcomes status quo cognitive bias.
+
+[10] KEY FINDINGS SUMMARY
+  Use these directly in Chapter V.
+
+  1. Synergy coefficient (alpha)     : 0.45
+     Low differentiation — agents converging
+
+  2. Overall role fidelity index     : 0.30
+     Role drift detected
+
+  3. Uncertainty acknowledgement     : 52.5%
+     Good epistemic hygiene
+
+  4. Rational revision rate          : 55.0%
+     Agents update beliefs rationally
+
+  5. GPT-4.1 equivalent cost         : $0.3215
+     vs estimated human consulting     : $3000
+     Cost efficiency ratio             : 9332x cheaper than human
+
+  6. Simulation health               : 100.0% calls succeeded
+     Reliable dataset
+
+[11] READY-TO-USE DISSERTATION SENTENCES
+  Copy-paste these into Chapter V after verifying numbers.
+
+  "The multi-agent system achieved a synergy coefficient (alpha) of 0.45 across ten case studies, falling below the 0.65-0.89 range identified in the literature as indicative of healthy agent role differentiation."
+
+  "Agents explicitly acknowledged uncertainty in 52.5% of Round 1 responses, suggesting adequate epistemic calibration for operational decision support."
+
+  "The equivalent cost of running this simulation on GPT-4.1 would have been $0.3215, compared to an estimated $3000 for equivalent human consulting time, representing a cost reduction of 100.0%."
+
+  "Post-outcome revision analysis found that 55.0% of agent responses showed rational belief updating after exposure to actual outcomes, supporting the system's capacity for feedback-driven learning."
